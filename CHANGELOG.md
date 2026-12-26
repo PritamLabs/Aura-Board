@@ -1,3 +1,11 @@
+# Aura Board
+
+## 1.0.1-rc.1 · 2026-12-26
+
+See [candidate notes](docs/RELEASE.md) for the Aura Studio integration, 44-entry catalog and stock icon support.
+
+# Upstream Gboard Patches history
+
 ## [5.2.0](https://github.com/jasonwu1994/Gboard-patches/compare/v5.1.1...v5.2.0) (2026-12-26)
 
 ### ✨ New Features

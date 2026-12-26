@@ -1,0 +1,17 @@
+{
+  "id": "prem_matte21_0",
+  "name": "Aura Board \u00b7 Rainbow Wave",
+  "is_light_theme": false,
+  "prefer_key_border": true,
+  "style_sheets": [
+    "style.css"
+  ],
+  "flavors": [
+    {
+      "type": "BORDER",
+      "style_sheets": [
+        "border.css"
+      ]
+    }
+  ]
+}

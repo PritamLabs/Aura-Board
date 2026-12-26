@@ -1,0 +1,37 @@
+@def color_base #0D0E13FF;
+@def color_header #0D0E13FF;
+@def color_label #F5F7FFFF;
+@def color_label_secondary #BFCDE6FF;
+@def color_state_key #22232CFF;
+@def color_state_key_pressed #30313BFF;
+@def color_state_key_dark #22232CFF;
+@def color_state_key_dark_pressed #30313BFF;
+@def color_state_space_bar #22232CFF;
+@def color_state_space_bar_pressed #30313BFF;
+@def color_generic_accent #61E5FFFF;
+@def color_popup_background #20213AFF;
+@def color_popup_label #FFFFFFFF;
+@def color_navbar #0D0E13FF;
+.keyboard-background { background_color: #0D0E13FF; }
+.keyboard-base-area { background_color: @color_base; }
+.keyboard-body-area { background_color: @color_base; }
+.keyboard-header-area { background_color: @color_header; }
+.candidates-area { background_color: @color_base; }
+.keytop { background_shape: rectangle; background_corner_radius: 9; background_color: @color_state_key; edge_width: 0; }
+.keytop:pressed { background_color: @color_state_key_pressed; }
+.keytop.dark { background_color: @color_state_key_dark; }
+.keytop.dark:pressed { background_color: @color_state_key_dark_pressed; }
+.keytop.for-space-bar { background_color: @color_state_space_bar; background_corner_radius: 13; }
+.keytop.for-space-bar:pressed { background_color: @color_state_space_bar_pressed; }
+.keytop.for-action-key { background_color: #2C2E39FF; background_corner_radius: 14; }
+.keytop.for-action-key:pressed { background_color: #383945FF; }
+.label, .icon { color: @color_label; }
+.label.secondary { color: @color_label_secondary; }
+.label.for-function-key, .icon.for-function-key { color: #61E5FFFF; }
+.icon.for-action-key, .label.for-space-key { color: #FFFFFFFF; }
+.label.for-candidate-key { color: #F2F5FFFF; }
+.divider.vertical.for-candidate-key { color: #8395B955; }
+.popup { background_color: @color_popup_background; background_shape: rectangle; background_corner_radius: 16; }
+.popup-item:pressed { background_color: #275787FF; }
+.label.for-popup-item { color: @color_popup_label; }
+.navbar { background_color: @color_navbar; }

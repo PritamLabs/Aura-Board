@@ -1,0 +1,17 @@
+{
+  "id": "prem_matte21_2",
+  "name": "Aura Board \u00b7 Solar Flare",
+  "is_light_theme": false,
+  "prefer_key_border": true,
+  "style_sheets": [
+    "style.css"
+  ],
+  "flavors": [
+    {
+      "type": "BORDER",
+      "style_sheets": [
+        "border.css"
+      ]
+    }
+  ]
+}
