@@ -1,6 +1,6 @@
 # Aura Board 💜
 
-![Candidate](https://img.shields.io/badge/1.0.1-rc.1-B996FF?labelColor=141321)
+![Release](https://img.shields.io/badge/1.0.1-B996FF?labelColor=141321)
 ![Gboard](https://img.shields.io/badge/Gboard-18.8.3-83CAFF?labelColor=141321)
 ![License](https://img.shields.io/badge/license-GPLv3-B996FF?labelColor=141321)
 
@@ -9,6 +9,8 @@
 Aura Board is an independent [PritamLabs](https://github.com/PritamLabs) fork of [Jason Wu’s Gboard Patches](https://github.com/jasonwu1994/Gboard-patches). It builds a Morphe patch bundle for a user-supplied Gboard APK. Google and Morphe do not maintain this fork.
 
 [Build instructions](#build) · [44 patches](patches-list.json) · [Test checklist](docs/TESTING.md) · [Release notes](docs/RELEASE.md) · [Security](SECURITY.md)
+
+**[Download Aura Board 1.0.1](https://github.com/PritamLabs/Aura-Board/releases/download/v1.0.1/Aura-Board-1.0.1.mpp)** · [SHA256SUMS](https://github.com/PritamLabs/Aura-Board/releases/download/v1.0.1/SHA256SUMS)
 
 ## Try Aura Studio
 
@@ -38,7 +40,7 @@ python3 aura/build.py
 (cd aura/work && sha256sum -c SHA256SUMS)
 ```
 
-The output is `aura/work/Aura-Board-1.0.1-rc.1.mpp`. This is a release candidate. Android patching, installation and hardware feedback still need device testing.
+The output is `aura/work/Aura-Board-1.0.1.mpp`. Android patching, installation and hardware feedback still need device testing.
 
 The [Aura build](aura/README.md) compiles the fork additions against a hash-locked upstream 5.2.0 MPP. The original Gradle modules remain the upstream development baseline. Running Gradle alone will omit Aura features. The build requires internet for the first download and does not require a GitHub Packages token.
 

@@ -193,7 +193,7 @@ files["META-INF/MANIFEST.MF"] = (
             "Name: Aura Board",
             "Description: RGB keyboard patches based on Gboard Patches 5.2.0.",
             "Version: " + version,
-            "Timestamp: 1798297200000",
+            "Timestamp: 1798298186000",
             "Source: https://github.com/PritamLabs/Aura-Board",
             "Author: PritamLabs and Jason Wu (upstream)",
             "Contact: https://github.com/PritamLabs/Aura-Board/issues",
