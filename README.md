@@ -3,6 +3,7 @@
 ![Release](https://img.shields.io/badge/1.0.1-B996FF?labelColor=141321)
 ![Gboard](https://img.shields.io/badge/Gboard-18.8.3-83CAFF?labelColor=141321)
 ![License](https://img.shields.io/badge/license-GPLv3-B996FF?labelColor=141321)
+[![Join Aura Board on Telegram](https://img.shields.io/badge/Telegram-Aura%20Board-B996FF?labelColor=141321&logo=telegram&logoColor=white)](https://t.me/aura_board)
 
 **A quieter RGB keyboard for Android.** Choose a matte theme, watch the spacebar move with your typing, and adjust touch feedback in Aura Studio.
 
@@ -11,6 +12,8 @@ Aura Board is an independent [PritamLabs](https://github.com/PritamLabs) fork of
 [Build instructions](#build) · [44 patches](patches-list.json) · [Test checklist](docs/TESTING.md) · [Release notes](docs/RELEASE.md) · [Security](SECURITY.md)
 
 **[Download Aura Board 1.0.1](https://github.com/PritamLabs/Aura-Board/releases/download/v1.0.1/Aura-Board-1.0.1.mpp)** · [SHA256SUMS](https://github.com/PritamLabs/Aura-Board/releases/download/v1.0.1/SHA256SUMS)
+
+Join [@aura_board on Telegram](https://t.me/aura_board) for release announcements and project updates.
 
 ## Try Aura Studio
 
